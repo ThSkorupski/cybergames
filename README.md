@@ -128,6 +128,7 @@ flowchart TD
 
 ### Fichiers
 
+- [Cahier des charges de la Mission 1](docs/cahier-des-charges.md)
 - [Export SQL de la structure](database/cybergames-db_2026-10-15.sql)
 - Schéma de la base de données au format Draw.io : [source](docs/schema-bdd.drawio), [image](docs/schema-bdd.png)
 - Schéma du parcours du site au format Draw.io : [source](docs/schema-site.drawio), [image](docs/schema-site.png)
